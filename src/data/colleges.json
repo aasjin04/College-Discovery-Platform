@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "IIT Delhi",
+    "location": "New Delhi",
+    "rating": 4.8,
+    "fees": "2,50,000",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585"
+  },
+  {
+    "id": 2,
+    "name": "IIT Bombay",
+    "location": "Mumbai",
+    "rating": 4.7,
+    "fees": "2,30,000",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1"
+  }
+]
