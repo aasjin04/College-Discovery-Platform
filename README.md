@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# College-Discovery-Platform
+🎓 A modern and responsive College Discovery Platform built using Next.js, TypeScript, Tailwind CSS, and Framer Motion 🚀 This project is designed to help students easily explore colleges, compare institutions, search for courses, and interact through discussion sections in a clean and user-friendly interface.
+>>>>>>> d97260fa0a1d8e65aaa0720cd49b0ce55950b890
